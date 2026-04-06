@@ -1,0 +1,447 @@
+---
+---
+
+<section id="hero" class="hero">
+  <!-- Background glows -->
+  <div class="hero__glow hero__glow--left" aria-hidden="true"></div>
+  <div class="hero__glow hero__glow--right" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <nav class="hero__nav" aria-label="Navegación principal">
+    <a href="/" class="hero__logo" aria-label="Churrería Porfirio — Inicio">PORFIRIO</a>
+    <ul class="hero__nav-links" role="list">
+      <li><a href="#menu">Catálogo</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#menu" class="hero__nav-cta">
+      ORDENAR
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </nav>
+
+  <!-- Two-column body -->
+  <div class="hero__body">
+
+    <!-- Left: text content -->
+    <div class="hero__content">
+      <p class="hero__label">— Churrería Artesanal —</p>
+
+      <h1 class="hero__h1">
+        <span class="hero__h1-churros">CHURROS</span>
+        <span class="hero__h1-porfirio">PORFIRIO</span>
+      </h1>
+
+      <div class="hero__desc-row">
+        <div class="hero__accent-line" aria-hidden="true"></div>
+        <p class="hero__description">
+          Crujientes por fuera, suaves por dentro.<br />
+          Hechos al momento, bañados en chocolate<br />
+          espeso. Pura tradición mexicana.
+        </p>
+      </div>
+
+      <a href="#menu" class="hero__cta">
+        <span>VER MENÚ</span>
+        <span class="hero__cta-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+    <!-- Right: product image -->
+    <div class="hero__image-col" aria-hidden="true">
+      <img
+        src="/assets/hero-churros.png"
+        alt="Churros artesanales con chocolate"
+        class="hero__image"
+        draggable="false"
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+
+  </div>
+
+  <!-- Bottom strip -->
+  <footer class="hero__strip">
+    <div class="hero__strip-locations">
+      <span>Col. Condesa, CDMX</span>
+      <span class="hero__strip-dot" aria-hidden="true">·</span>
+      <span>Col. Roma Norte, CDMX</span>
+      <span class="hero__strip-dot" aria-hidden="true">·</span>
+      <span>Polanco, CDMX</span>
+    </div>
+    <div class="hero__strip-scroll">
+      <span>Scroll</span>
+      <span class="hero__strip-line" aria-hidden="true"></span>
+    </div>
+  </footer>
+</section>
+
+<style>
+  /* ── Root ───────────────────────────────────────── */
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 100svh;
+    background-color: #192330;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── Background glows ───────────────────────────── */
+  .hero__glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero__glow--left {
+    background: radial-gradient(
+      ellipse 55% 60% at 22% 50%,
+      rgba(74, 158, 255, 0.12) 0%,
+      transparent 100%
+    );
+  }
+  .hero__glow--right {
+    background:
+      radial-gradient(
+        ellipse 65% 130% at 85% 55%,
+        rgba(74, 158, 255, 0.30) 0%,
+        rgba(37, 99, 235, 0.12) 48%,
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 50% 80% at 90% 60%,
+        rgba(74, 158, 255, 0.14) 0%,
+        transparent 100%
+      );
+  }
+
+  /* ── Nav ────────────────────────────────────────── */
+  .hero__nav {
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    padding: 0 clamp(24px, 4.5vw, 64px);
+    gap: 32px;
+  }
+  .hero__logo {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: #4A9EFF;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    flex-shrink: 0;
+  }
+  .hero__nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .hero__nav-links a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(250, 250, 245, 0.60);
+    text-decoration: none;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: color 200ms ease;
+  }
+  .hero__nav-links a:hover { color: #FAFAF5; }
+  .hero__nav-cta {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    border: 1px solid #4A9EFF;
+    border-radius: 100px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: #4A9EFF;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 200ms ease, color 200ms ease;
+  }
+  .hero__nav-cta:hover { background: #4A9EFF; color: #0F172A; }
+
+  /* ── Two-column body ────────────────────────────── */
+  .hero__body {
+    position: relative;
+    z-index: 5;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    padding: 0 clamp(24px, 4.5vw, 64px);
+    gap: 0;
+  }
+
+  /* ── Left: content ──────────────────────────────── */
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 24px;
+  }
+  .hero__label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.32em;
+    color: #4A9EFF;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+  }
+  .hero__h1 {
+    margin: 0 0 8px;
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+  .hero__h1-churros {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    /* 108px at 1440px viewport = 7.5vw */
+    font-size: clamp(52px, 7.5vw, 116px);
+    color: rgba(250, 250, 245, 0.88);
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+  .hero__h1-porfirio {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    /* 156px at 1440px viewport = 10.8vw */
+    font-size: clamp(68px, 10.8vw, 160px);
+    color: #4A9EFF;
+    letter-spacing: -0.03em;
+    line-height: 0.92;
+    white-space: nowrap;
+  }
+  .hero__desc-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 20px 0 32px;
+  }
+  .hero__accent-line {
+    width: 2px;
+    flex-shrink: 0;
+    height: 58px;
+    background: #4A9EFF;
+    margin-top: 4px;
+    transform-origin: top center;
+    transform: scaleY(0);
+  }
+  .hero__description {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(13px, 1.1vw, 16px);
+    line-height: 1.65;
+    color: #E6DACB;
+    margin: 0;
+  }
+  .hero__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 10px 12px 10px 22px;
+    border: 1.5px solid #4A9EFF;
+    border-radius: 100px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    color: #FAFAF5;
+    text-decoration: none;
+    transition: background 250ms ease, border-color 250ms ease;
+  }
+  .hero__cta:hover {
+    background: rgba(74, 158, 255, 0.12);
+    border-color: rgba(74, 158, 255, 0.8);
+  }
+  .hero__cta-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: #4A9EFF;
+    border-radius: 50%;
+    flex-shrink: 0;
+    transition: background 250ms ease;
+  }
+  .hero__cta:hover .hero__cta-arrow { background: #2563EB; }
+
+  /* ── Right: product image ───────────────────────── */
+  .hero__image-col {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: clamp(-20px, -2vw, -40px);
+  }
+  .hero__image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    display: block;
+    user-select: none;
+    pointer-events: none;
+    transform: scale(1.20);
+  }
+
+  /* ── Bottom strip ───────────────────────────────── */
+  .hero__strip {
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 clamp(24px, 4.5vw, 64px);
+    border-top: 1px solid rgba(250, 250, 245, 0.08);
+  }
+  .hero__strip-locations {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: rgba(250, 250, 245, 0.35);
+    text-transform: uppercase;
+  }
+  .hero__strip-dot { opacity: 0.3; }
+  .hero__strip-scroll {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: rgba(250, 250, 245, 0.28);
+    text-transform: uppercase;
+  }
+  .hero__strip-line {
+    display: block;
+    width: 32px;
+    height: 1px;
+    background: rgba(250, 250, 245, 0.22);
+  }
+
+  /* ── Responsive: tablet ─────────────────────────── */
+  @media (max-width: 900px) {
+    .hero__body {
+      grid-template-columns: 1fr;
+      padding-top: 32px;
+      padding-bottom: 24px;
+    }
+    .hero__content {
+      padding-right: 0;
+    }
+    .hero__image-col {
+      display: none;
+    }
+    .hero__h1-churros  { font-size: clamp(40px, 10vw, 80px); }
+    .hero__h1-porfirio { font-size: clamp(52px, 13vw, 108px); }
+    .hero__strip-locations span:nth-child(5),
+    .hero__strip-dot:nth-child(4) { display: none; }
+  }
+
+  /* ── Responsive: mobile ─────────────────────────── */
+  @media (max-width: 600px) {
+    .hero__nav-links { display: none; }
+    .hero__strip-locations span:nth-child(3),
+    .hero__strip-dot:nth-child(2) { display: none; }
+    .hero__h1-churros  { font-size: clamp(38px, 12vw, 60px); }
+    .hero__h1-porfirio { font-size: clamp(50px, 15vw, 80px); }
+    .hero__description br { display: none; }
+  }
+</style>
+
+<script>
+  import gsap from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  const ITEMS = [
+    '.hero__label',
+    '.hero__h1-churros',
+    '.hero__h1-porfirio',
+    '.hero__desc-row',
+    '.hero__cta',
+    '.hero__image-col',
+    '.hero__strip',
+  ];
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reduceMotion) {
+    // Show everything immediately — no animation
+    gsap.set(ITEMS, { opacity: 1, visibility: 'visible' });
+    gsap.set('.hero__accent-line', { scaleY: 1 });
+  } else {
+    // ── Set initial hidden states ──────────────────
+    gsap.set(ITEMS, { autoAlpha: 0 });
+    gsap.set('.hero__accent-line', { scaleY: 0 });
+    gsap.set('.hero__label',     { y: 12 });
+    gsap.set('.hero__h1-churros', { y: 30 });
+    gsap.set('.hero__h1-porfirio', { y: 40 });
+    gsap.set('.hero__desc-row',  { x: -16 });
+    gsap.set('.hero__cta',       { y: 16, scale: 0.96 });
+    gsap.set('.hero__image-col', { scale: 1.04 });
+    gsap.set('.hero__strip',     { y: 10 });
+
+    // ── Intro timeline ───────────────────────────
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+
+    tl.from('.hero__nav',        { y: -40, autoAlpha: 0, duration: 0.7 }, 0);
+    tl.to('.hero__image-col',    { autoAlpha: 1, scale: 1, duration: 1.0, ease: 'power2.out' }, 0.2);
+    tl.to('.hero__label',        { autoAlpha: 1, y: 0, duration: 0.5 }, 0.3);
+    tl.to('.hero__h1-churros',   { autoAlpha: 1, y: 0, duration: 0.6 }, 0.4);
+    tl.to('.hero__h1-porfirio',  { autoAlpha: 1, y: 0, duration: 0.7 }, 0.52);
+    tl.to('.hero__accent-line',  { scaleY: 1, duration: 0.5, ease: 'power2.inOut' }, 0.85);
+    tl.to('.hero__desc-row',     { autoAlpha: 1, x: 0, duration: 0.5 }, 0.90);
+    tl.to('.hero__cta',          { autoAlpha: 1, y: 0, scale: 1, duration: 0.5, ease: 'back.out(1.4)' }, 1.05);
+    tl.to('.hero__strip',        { autoAlpha: 1, y: 0, duration: 0.4 }, 1.1);
+
+    // ── Ambient glow pulse ───────────────────────
+    gsap.to('.hero__glow--right', {
+      opacity: 0.7, duration: 3, repeat: -1, yoyo: true, ease: 'sine.inOut', delay: 2.2,
+    });
+
+    // ── ScrollTrigger: product parallax ──────────
+    gsap.to('.hero__image-col', {
+      y: -80, ease: 'none',
+      scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: 1.2 },
+    });
+
+    // ── ScrollTrigger: content fade on exit ──────
+    gsap.to('.hero__content', {
+      autoAlpha: 0, y: -40, ease: 'none',
+      scrollTrigger: { trigger: '#hero', start: '65% top', end: 'bottom top', scrub: 1 },
+    });
+  }
+</script>
